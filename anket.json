@@ -1,0 +1,201 @@
+[
+  {
+    "id": 0,
+    "field": "full_name",
+    "text": "Adınız ve soyadınız nedir?",
+    "type": "text",
+    "skip_allowed": true
+  },
+  {
+    "id": 1,
+    "field": "gender",
+    "text": "Cinsiyetiniz nedir?",
+    "type": "single_choice",
+    "options": ["Erkek", "Kadın", "Cevap Vermek İstemiyorum"]
+  },
+  {
+    "id": 2,
+    "field": "age",
+    "text": "Kaç yaşındasınız?",
+    "type": "number",
+    "validation": { "min": 15, "max": 120 },
+    "skip_allowed": true
+  },
+  {
+    "id": 3,
+    "field": "education",
+    "text": "Eğitim durumunuz nedir?",
+    "type": "single_choice",
+    "options": [
+      "İlkokul ve Altı",
+      "Ortaokul ve İlköğretim",
+      "Lise",
+      "Yüksekokul",
+      "Lisans, Yüksek Lisans veya Doktora",
+      "Cevap Vermek İstemiyorum"
+    ]
+  },
+  {
+    "id": 4,
+    "field": "ethnicity",
+    "text": "Kendinizi etnik olarak nasıl tanımlarsınız?",
+    "type": "single_choice",
+    "options": ["Türk", "Kürt", "Zaza", "Arap", "Diğer", "Cevap Vermek İstemiyorum"],
+    "allow_other_text": true
+  },
+  {
+    "id": 5,
+    "field": "mother_tongue",
+    "text": "Ana diliniz nedir?",
+    "type": "single_choice",
+    "options": ["Türkçe", "Kürtçe", "Zazaca", "Arapça", "Diğer", "Cevap Vermek İstemiyorum"],
+    "allow_other_text": true
+  },
+  {
+    "id": 6,
+    "field": "employment_status",
+    "text": "Çalışma durumunuz nedir?",
+    "type": "single_choice",
+    "options": [
+      "İşçi",
+      "Emekli",
+      "Ev Hanımı",
+      "Öğrenci",
+      "Esnaf",
+      "Memur",
+      "İşsiz",
+      "Diğer",
+      "Cevap Vermek İstemiyorum"
+    ],
+    "allow_other_text": true
+  },
+  {
+    "id": 7,
+    "field": "vote_2023_mp",
+    "text": "14 Mayıs 2023 Milletvekili Seçimlerinde hangi partiye oy verdiniz?",
+    "type": "single_choice",
+    "options": [
+      "AK Parti",
+      "CHP",
+      "MHP",
+      "İYİ Parti",
+      "HDP-YSP",
+      "YRP",
+      "ZAFER",
+      "Oy Kullanmadım",
+      "Yaşım Tutmuyordu",
+      "Diğer",
+      "Cevap Vermek İstemiyorum"
+    ],
+    "allow_other_text": true
+  },
+  {
+    "id": 8,
+    "field": "vote_if_election_tomorrow",
+    "text": "Yarın genel seçim olsa hangi partiye oy verirsiniz?",
+    "type": "single_choice",
+    "options": [
+      "AK Parti",
+      "CHP",
+      "MHP",
+      "İYİ Parti",
+      "DEM Parti",
+      "YRP",
+      "HÜDA-PAR",
+      "TİP",
+      "Oy Kullanmam",
+      "Kararsızım",
+      "Diğer",
+      "Cevap Vermek İstemiyorum"
+    ],
+    "allow_other_text": true
+  },
+  {
+    "id": 9,
+    "field": "vote_if_party_not_running",
+    "text": "Oy vermeyi düşündüğünüz parti seçime katılmazsa hangi partiye oy verirsiniz?",
+    "type": "single_choice",
+    "options": [
+      "AK Parti",
+      "CHP",
+      "MHP",
+      "İYİ Parti",
+      "DEM Parti",
+      "YRP",
+      "HÜDA-PAR",
+      "TİP",
+      "Oy Kullanmam",
+      "Kararsızım",
+      "Diğer",
+      "Cevap Vermek İstemiyorum"
+    ],
+    "allow_other_text": true
+  },
+  {
+    "id": 10,
+    "field": "vote_2023_pres_first_round",
+    "text": "14 Mayıs 2023 Cumhurbaşkanlığı 1. Tur Seçimlerinde hangi adaya oy verdiniz?",
+    "type": "single_choice",
+    "options": [
+      "Recep Tayyip Erdoğan",
+      "Kemal Kılıçdaroğlu",
+      "Sinan Oğan",
+      "Muharrem İnce",
+      "Oy Kullanmadım",
+      "Yaşım Tutmuyordu",
+      "Cevap Vermek İstemiyorum"
+    ]
+  },
+
+  {
+    "id": 11,
+    "field": "erdogan_re_candidate",
+    "text": "Erdoğan’ın yeniden aday olabilmesi için kanun değişikliği yapılmalı mı?",
+    "type": "single_choice",
+    "options": ["Evet", "Hayır", "Kararsızım", "Fikrim Yok", "Cevap Vermek İstemiyorum"]
+  },
+
+  {
+    "id": 12,
+    "field": "ozgur_ozel_performance",
+    "text": "CHP Genel Başkanı Özgür Özel’in siyasi performansını nasıl değerlendiriyorsunuz?",
+    "type": "single_choice",
+    "options": [
+      "Çok Başarılı",
+      "Başarılı",
+      "Ne Başarılı Ne Başarısız",
+      "Başarısız",
+      "Çok Başarısız",
+      "Fikrim Yok",
+      "Cevap Vermek İstemiyorum"
+    ]
+  },
+
+  {
+    "id": 13,
+    "field": "terror_free_process_opinion",
+    "text": "“Terörsüz Türkiye süreci Öcalan’ın katkısı olmadan başarıya ulaşamaz” görüşüne katılıyor musunuz?",
+    "type": "single_choice",
+    "options": [
+      "Katılıyorum",
+      "Katılmıyorum",
+      "Kararsızım",
+      "Fikrim Yok",
+      "Cevap Vermek İstemiyorum"
+    ]
+  },
+
+  {
+    "id": 14,
+    "field": "demirtas_vs_ocalan",
+    "text": "Kürtlerin taleplerini Demirtaş mı yoksa Öcalan mı daha iyi temsil ediyor?",
+    "type": "single_choice",
+    "options": [
+      "Demirtaş",
+      "Öcalan",
+      "Kararsızım",
+      "Fikrim Yok",
+      "Cevap Vermek İstemiyorum"
+    ]
+  }
+]
